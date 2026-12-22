@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:annotation>
+    <xs:documentation>Structure des grilles. Les règles de la flotte sont vérifiées par XSLT.</xs:documentation>
+  </xs:annotation>
+
+  <xs:simpleType name="Colonne">
+    <xs:restriction base="xs:string">
+      <xs:length value="1"/>
+      <xs:pattern value="[A-J]"/>
+    </xs:restriction>
+  </xs:simpleType>
+
+  <xs:simpleType name="Ligne">
+    <xs:restriction base="xs:integer">
+      <xs:minInclusive value="1"/>
+      <xs:maxInclusive value="10"/>
+    </xs:restriction>
+  </xs:simpleType>
+
+  <xs:simpleType name="TypeNavire">
+    <xs:restriction base="xs:string">
+      <xs:enumeration value="porte-avions"/>
+      <xs:enumeration value="croiseur"/>
+      <xs:enumeration value="contre-torpilleur"/>
+      <xs:enumeration value="sous-marin"/>
+    </xs:restriction>
+  </xs:simpleType>
+
+  <xs:complexType name="Position">
+    <xs:attribute name="colonne" type="Colonne" use="required"/>
+    <xs:attribute name="ligne" type="Ligne" use="required"/>
+  </xs:complexType>
+
+  <xs:element name="grille">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="flotte">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="navire" minOccurs="0" maxOccurs="unbounded">
+                <xs:complexType>
+                  <xs:sequence>
+                    <xs:element name="case" type="Position" minOccurs="0" maxOccurs="unbounded"/>
+                  </xs:sequence>
+                  <xs:attribute name="id" type="xs:ID" use="required"/>
+                  <xs:attribute name="type" type="TypeNavire" use="required"/>
+                </xs:complexType>
+              </xs:element>
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="tirs">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="tir" type="Position" minOccurs="0" maxOccurs="unbounded"/>
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:sequence>
+      <xs:attribute name="titre" type="xs:string" use="required"/>
+    </xs:complexType>
+    <xs:key name="tirsDistincts">
+      <xs:selector xpath="tirs/tir"/>
+      <xs:field xpath="@colonne"/>
+      <xs:field xpath="@ligne"/>
+    </xs:key>
+  </xs:element>
+</xs:schema>

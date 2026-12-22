@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Quantités de la petite flotte pédagogique. -->
+<regles>
+  <type nom="porte-avions" longueur="6" quantite="0"/>
+  <type nom="croiseur" longueur="4" quantite="1"/>
+  <type nom="contre-torpilleur" longueur="3" quantite="1"/>
+  <type nom="sous-marin" longueur="2" quantite="1"/>
+</regles>

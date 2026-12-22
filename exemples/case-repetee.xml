@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<grille titre="Une case est répétée dans un navire">
+  <flotte>
+    <navire id="c1" type="croiseur">
+      <case colonne="A" ligne="1" />
+      <case colonne="A" ligne="1" />
+      <case colonne="C" ligne="1" />
+      <case colonne="D" ligne="1" />
+    </navire>
+    <navire id="t1" type="contre-torpilleur">
+      <case colonne="G" ligne="3" />
+      <case colonne="G" ligne="4" />
+      <case colonne="G" ligne="5" />
+    </navire>
+    <navire id="s1" type="sous-marin">
+      <case colonne="B" ligne="7" />
+      <case colonne="C" ligne="7" />
+    </navire>
+  </flotte>
+  <tirs>
+    <tir colonne="A" ligne="1" />
+    <tir colonne="G" ligne="3" />
+    <tir colonne="B" ligne="7" />
+    <tir colonne="C" ligne="7" />
+    <tir colonne="J" ligne="10" />
+  </tirs>
+</grille>

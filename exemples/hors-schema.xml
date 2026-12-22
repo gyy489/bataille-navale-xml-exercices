@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Ce document doit échouer à la validation XSD. -->
+<grille titre="Des erreurs de structure">
+  <flotte>
+    <navire id="s1">
+      <case colonne="K" ligne="0"/>
+    </navire>
+  </flotte>
+  <tirs/>
+</grille>
