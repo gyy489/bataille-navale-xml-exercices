@@ -1,0 +1,365 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<grille xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="grille.xsd" titre="Une configuration en cours de partie">
+    <!-- Chaque élément case décrit une case : ligne et colonne sont des attributs ; type est obligatoire ; navire identifie le bateau ; l'absence de tire signifie que la case n'a pas été visée. -->
+    <!-- Ligne 1 -->
+    <case colonne="A" ligne="1">
+        <type>porte-avions</type>
+        <navire>pa1</navire>
+        <tire>true</tire>
+    </case>
+    <case colonne="B" ligne="1">
+        <type>porte-avions</type>
+        <navire>pa1</navire>
+        <tire>true</tire>
+    </case>
+    <case colonne="C" ligne="1">
+        <type>porte-avions</type>
+        <navire>pa1</navire>
+    </case>
+    <case colonne="D" ligne="1">
+        <type>porte-avions</type>
+        <navire>pa1</navire>
+    </case>
+    <case colonne="E" ligne="1">
+        <type>porte-avions</type>
+        <navire>pa1</navire>
+    </case>
+    <case colonne="F" ligne="1">
+        <type>porte-avions</type>
+        <navire>pa1</navire>
+    </case>
+    <case colonne="G" ligne="1">
+        <type>mer</type>
+    </case>
+    <case colonne="H" ligne="1">
+        <type>sous-marin</type>
+        <navire>sm1</navire>
+        <tire>true</tire>
+    </case>
+    <case colonne="I" ligne="1">
+        <type>sous-marin</type>
+        <navire>sm1</navire>
+        <tire>true</tire>
+    </case>
+    <case colonne="J" ligne="1">
+        <type>mer</type>
+    </case>
+    <!-- Ligne 2 -->
+    <case colonne="A" ligne="2">
+        <type>mer</type>
+    </case>
+    <case colonne="B" ligne="2">
+        <type>mer</type>
+    </case>
+    <case colonne="C" ligne="2">
+        <type>mer</type>
+        <tire>true</tire>
+    </case>
+    <case colonne="D" ligne="2">
+        <type>mer</type>
+    </case>
+    <case colonne="E" ligne="2">
+        <type>mer</type>
+    </case>
+    <case colonne="F" ligne="2">
+        <type>mer</type>
+    </case>
+    <case colonne="G" ligne="2">
+        <type>mer</type>
+    </case>
+    <case colonne="H" ligne="2">
+        <type>mer</type>
+    </case>
+    <case colonne="I" ligne="2">
+        <type>mer</type>
+    </case>
+    <case colonne="J" ligne="2">
+        <type>mer</type>
+    </case>
+    <!-- Ligne 3 -->
+    <case colonne="A" ligne="3">
+        <type>croiseur</type>
+        <navire>cr1</navire>
+    </case>
+    <case colonne="B" ligne="3">
+        <type>croiseur</type>
+        <navire>cr1</navire>
+    </case>
+    <case colonne="C" ligne="3">
+        <type>croiseur</type>
+        <navire>cr1</navire>
+    </case>
+    <case colonne="D" ligne="3">
+        <type>croiseur</type>
+        <navire>cr1</navire>
+    </case>
+    <case colonne="E" ligne="3">
+        <type>mer</type>
+    </case>
+    <case colonne="F" ligne="3">
+        <type>croiseur</type>
+        <navire>cr2</navire>
+        <tire>true</tire>
+    </case>
+    <case colonne="G" ligne="3">
+        <type>croiseur</type>
+        <navire>cr2</navire>
+    </case>
+    <case colonne="H" ligne="3">
+        <type>croiseur</type>
+        <navire>cr2</navire>
+    </case>
+    <case colonne="I" ligne="3">
+        <type>croiseur</type>
+        <navire>cr2</navire>
+    </case>
+    <case colonne="J" ligne="3">
+        <type>mer</type>
+        <tire>true</tire>
+    </case>
+    <!-- Ligne 4 -->
+    <case colonne="A" ligne="4">
+        <type>mer</type>
+    </case>
+    <case colonne="B" ligne="4">
+        <type>mer</type>
+    </case>
+    <case colonne="C" ligne="4">
+        <type>mer</type>
+    </case>
+    <case colonne="D" ligne="4">
+        <type>mer</type>
+    </case>
+    <case colonne="E" ligne="4">
+        <type>mer</type>
+    </case>
+    <case colonne="F" ligne="4">
+        <type>mer</type>
+    </case>
+    <case colonne="G" ligne="4">
+        <type>mer</type>
+    </case>
+    <case colonne="H" ligne="4">
+        <type>mer</type>
+    </case>
+    <case colonne="I" ligne="4">
+        <type>mer</type>
+    </case>
+    <case colonne="J" ligne="4">
+        <type>mer</type>
+    </case>
+    <!-- Ligne 5 -->
+    <case colonne="A" ligne="5">
+        <type>contre-torpilleur</type>
+        <navire>ct1</navire>
+    </case>
+    <case colonne="B" ligne="5">
+        <type>contre-torpilleur</type>
+        <navire>ct1</navire>
+    </case>
+    <case colonne="C" ligne="5">
+        <type>contre-torpilleur</type>
+        <navire>ct1</navire>
+    </case>
+    <case colonne="D" ligne="5">
+        <type>mer</type>
+        <tire>true</tire>
+    </case>
+    <case colonne="E" ligne="5">
+        <type>contre-torpilleur</type>
+        <navire>ct2</navire>
+        <tire>true</tire>
+    </case>
+    <case colonne="F" ligne="5">
+        <type>contre-torpilleur</type>
+        <navire>ct2</navire>
+        <tire>true</tire>
+    </case>
+    <case colonne="G" ligne="5">
+        <type>contre-torpilleur</type>
+        <navire>ct2</navire>
+        <tire>true</tire>
+    </case>
+    <case colonne="H" ligne="5">
+        <type>mer</type>
+    </case>
+    <case colonne="I" ligne="5">
+        <type>mer</type>
+    </case>
+    <case colonne="J" ligne="5">
+        <type>mer</type>
+    </case>
+    <!-- Ligne 6 -->
+    <case colonne="A" ligne="6">
+        <type>mer</type>
+    </case>
+    <case colonne="B" ligne="6">
+        <type>mer</type>
+        <tire>true</tire>
+    </case>
+    <case colonne="C" ligne="6">
+        <type>mer</type>
+    </case>
+    <case colonne="D" ligne="6">
+        <type>mer</type>
+    </case>
+    <case colonne="E" ligne="6">
+        <type>mer</type>
+    </case>
+    <case colonne="F" ligne="6">
+        <type>mer</type>
+    </case>
+    <case colonne="G" ligne="6">
+        <type>mer</type>
+    </case>
+    <case colonne="H" ligne="6">
+        <type>mer</type>
+    </case>
+    <case colonne="I" ligne="6">
+        <type>mer</type>
+    </case>
+    <case colonne="J" ligne="6">
+        <type>mer</type>
+    </case>
+    <!-- Ligne 7 -->
+    <case colonne="A" ligne="7">
+        <type>contre-torpilleur</type>
+        <navire>ct3</navire>
+        <tire>true</tire>
+    </case>
+    <case colonne="B" ligne="7">
+        <type>contre-torpilleur</type>
+        <navire>ct3</navire>
+    </case>
+    <case colonne="C" ligne="7">
+        <type>contre-torpilleur</type>
+        <navire>ct3</navire>
+    </case>
+    <case colonne="D" ligne="7">
+        <type>mer</type>
+        <tire>true</tire>
+    </case>
+    <case colonne="E" ligne="7">
+        <type>sous-marin</type>
+        <navire>sm2</navire>
+        <tire>true</tire>
+    </case>
+    <case colonne="F" ligne="7">
+        <type>sous-marin</type>
+        <navire>sm2</navire>
+    </case>
+    <case colonne="G" ligne="7">
+        <type>mer</type>
+    </case>
+    <case colonne="H" ligne="7">
+        <type>mer</type>
+    </case>
+    <case colonne="I" ligne="7">
+        <type>mer</type>
+    </case>
+    <case colonne="J" ligne="7">
+        <type>mer</type>
+    </case>
+    <!-- Ligne 8 -->
+    <case colonne="A" ligne="8">
+        <type>mer</type>
+    </case>
+    <case colonne="B" ligne="8">
+        <type>mer</type>
+    </case>
+    <case colonne="C" ligne="8">
+        <type>mer</type>
+    </case>
+    <case colonne="D" ligne="8">
+        <type>mer</type>
+    </case>
+    <case colonne="E" ligne="8">
+        <type>mer</type>
+    </case>
+    <case colonne="F" ligne="8">
+        <type>mer</type>
+    </case>
+    <case colonne="G" ligne="8">
+        <type>mer</type>
+    </case>
+    <case colonne="H" ligne="8">
+        <type>mer</type>
+        <tire>true</tire>
+    </case>
+    <case colonne="I" ligne="8">
+        <type>mer</type>
+    </case>
+    <case colonne="J" ligne="8">
+        <type>sous-marin</type>
+        <navire>sm4</navire>
+        <tire>true</tire>
+    </case>
+    <!-- Ligne 9 -->
+    <case colonne="A" ligne="9">
+        <type>sous-marin</type>
+        <navire>sm3</navire>
+        <tire>true</tire>
+    </case>
+    <case colonne="B" ligne="9">
+        <type>sous-marin</type>
+        <navire>sm3</navire>
+        <tire>true</tire>
+    </case>
+    <case colonne="C" ligne="9">
+        <type>mer</type>
+    </case>
+    <case colonne="D" ligne="9">
+        <type>mer</type>
+    </case>
+    <case colonne="E" ligne="9">
+        <type>mer</type>
+    </case>
+    <case colonne="F" ligne="9">
+        <type>mer</type>
+    </case>
+    <case colonne="G" ligne="9">
+        <type>mer</type>
+    </case>
+    <case colonne="H" ligne="9">
+        <type>mer</type>
+    </case>
+    <case colonne="I" ligne="9">
+        <type>mer</type>
+    </case>
+    <case colonne="J" ligne="9">
+        <type>sous-marin</type>
+        <navire>sm4</navire>
+    </case>
+    <!-- Ligne 10 -->
+    <case colonne="A" ligne="10">
+        <type>mer</type>
+    </case>
+    <case colonne="B" ligne="10">
+        <type>mer</type>
+    </case>
+    <case colonne="C" ligne="10">
+        <type>mer</type>
+    </case>
+    <case colonne="D" ligne="10">
+        <type>mer</type>
+    </case>
+    <case colonne="E" ligne="10">
+        <type>mer</type>
+    </case>
+    <case colonne="F" ligne="10">
+        <type>mer</type>
+        <tire>true</tire>
+    </case>
+    <case colonne="G" ligne="10">
+        <type>mer</type>
+    </case>
+    <case colonne="H" ligne="10">
+        <type>mer</type>
+    </case>
+    <case colonne="I" ligne="10">
+        <type>mer</type>
+    </case>
+    <case colonne="J" ligne="10">
+        <type>mer</type>
+    </case>
+</grille>

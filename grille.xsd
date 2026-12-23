@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema">
+
+<!--
+Principe : définir les informations de chaque case.
+La ligne et la colonne sont des attributs obligatoires.
+Le type de case est obligatoire ; l'identifiant du navire et l'état de tir sont facultatifs.
+La longueur des navires sera vérifiée par XSLT.
+Les cases d'un même navire partagent son identifiant ; celui-ci est donc une chaîne de caractères.
+Vérifier ensuite que la grille contient 100 éléments case.
+-->
+
+
+<!-- Définition des coordonnées de la grille. -->
+    <xs:string name = "colonne">
+        <xs:string base="xs:string">
+            <xs:string value="A"/>
+            <xs:string value="B"/>
+            <xs:string value="C"/>
+            <xs:string value="D"/>
+            <xs:string value="E"/>
+            <xs:string value="F"/>
+            <xs:string value="G"/>
+            <xs:string value="H"/>
+            <xs:string value="I"/>
+            <xs:string value="J"/>
+        </xs:string>
+    </xs:string>
+    <xs:string name = "ligne">
+        <xs:string base = "xs:integer">
+            <xs:integer value="1"/>
+            <xs:integer value="2"/>
+            <xs:integer value="3"/>
+            <xs:integer value="4"/>
+            <xs:integer value="5"/>
+            <xs:integer value="6"/>
+            <xs:integer value="7"/>
+            <xs:integer value="8"/>
+            <xs:integer value="9"/>
+            <xs:integer value="10"/>
+        </xs:string>
+    </xs:string>
+
+<!-- Types de cases autorisés : porte-avions, croiseur, contre-torpilleur, sous-marin et mer. -->
+    <xs:string name = "typeNavire">
+        <xs:string base="xs:string">
+            <xs:string value="porte-avions"/>
+            <xs:string value="croiseur"/>
+            <xs:string value="contre-torpilleur"/>
+            <xs:string value="sous-marin"/>
+            <xs:string value="mer"/>
+        </xs:string>
+    </xs:string>
+
+    
+<!--========================================================================-->
+<!-- Définition des informations d'une case. -->
+    <xs:complexType name = "case">
+        <xs:attribute name = "colonne" type = "colonne" use = "required"/>
+        <xs:attribute name = "ligne" type = "ligne" use = "required"/>
+        <xs:sequence>
+            <xs:element name = "type" type = "typeNavire"/>
+            <!-- Une case occupée porte l'identifiant du navire ; cette règle est vérifiée par XSLT. -->
+            <xs:element name = "navire" type = "xs:string" minOccurs="0"/>
+            <!-- Facultatif : true indique une case déjà visée, false une case qui n'a pas encore été visée. -->
+            <xs:element name = "tire" type = "xs:boolean" minOccurs="0"/>
+        </xs:sequence>
+    </xs:complexType>   
+
+
+<!-- Vérification du nombre de cases : exactement 100. -->
+    <xs:element name = "grille">
+        <xs:complexType>
+            <xs:sequence>
+                <xs:element 
+                name = "case"
+                type = "case" 
+                maxOccurs = "100" 
+                minOccurs = "100"/>
+            </xs:sequence>
+        </xs:complexType>
+    </xs:element>
+
+</xs:schema>
+
+
+
+
+
+
+
+
+
+
+
